@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheets" href="/stylesheets/style.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+      <nav
+      class="fixed top-0 left-0 right-0 z-50 bg-gray-800 text-white flex flex-row items-center h-16 px-5"
+    >
+      <div class="text-lg font-bold">USERS SITE</div>
+
+      <button
+        id="hamburgerBtn"
+        aria-label="Open menu"
+        class="ml-auto text-2xl lg:hidden"
+      >
+        ☰
+      </button>
+
+      <button
+        id="closeBtn"
+        aria-label="Close menu"
+        class="ml-auto hidden text-2xl lg:hidden"
+      >
+        ✖
+      </button>
+
+      <ul id="menu" class="hidden lg:flex flex-row space-x-6 ml-auto">
+        <li>
+          <a
+            href="/"
+            class=" font-bold text-white focus:outline-none focus:ring-2 focus:ring-white"
+            > Home</a
+          >
+        </li>
+        <!-- <li>
+          <a
+            href="#about"
+            class="hover:text-gray-300 focus:outline-none focus:ring-2 focus:ring-white"
+            >About</a
+          >
+        </li>
+        <li>
+          <a
+            href="#services"
+            class="hover:text-gray-300 focus:outline-none focus:ring-2 focus:ring-white"
+            >Services</a
+          >
+        </li>
+        <li>
+          <a
+            href="#contact"
+            class="hover:text-gray-300 focus:outline-none focus:ring-2 focus:ring-white"
+            >Contact</a
+          >
+        </li> -->
+      </ul>
+    </nav>
+     <body class="w-full h-full bg-zinc-900 p-10 text-white mt-36 px-36">
+
+    <h1 class="text-3xl tracking-tighter mb-3">Update User</h1>
+    <form action="/update/<%= user._id %>" method="post">
+      <input
+        class="px-5 py-2 outline-none bg-transparent border-2 border-zinc-800 rounded-lg"
+        type="text"
+        name="name"
+        placeholder="name"
+         value="<%= user.name%>"
+      />
+      <input
+        class="px-5 py-2 outline-none bg-transparent border-2 border-zinc-800 rounded-lg"
+        type="text"
+        name="email"
+        placeholder="email"
+        value="<%= user.email%>"
+      />
+      <input
+        class="px-5 py-2 outline-none bg-transparent border-2 border-zinc-800 rounded-lg"
+        type="text"
+        name="image"
+        placeholder="imageurl"
+         value="<%= user.image%>"
+      />
+      <input
+        class="px-5 py-2 bg-yellow-500 text-black font-semibold hover:shadow-lg hover:bg-yellow-600 rounded-lg ml-3"
+        type="submit"
+        value="Updated User"
+      />
+    </form>
+         <div class=" right-0 mt-52 text-right">
+      <a class="underline text-blue-400" href="/read">Read &rarr;
+</a>
+    </div>
+  </body>
+</html>
+ 
